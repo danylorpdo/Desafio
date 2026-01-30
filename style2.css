@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #F5F4F0;
+  font-family: "Open Sans", sans-serif;
+  color: #333;
+}
+
+.Master {
+  width: 1140px;
+  padding: 24px;
+  background-color: #D9D9D9;
+  margin: 48px auto;
+  border-radius: 24px;
+}
+
+
+.headline {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #E1624F;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+
+
+h1 {
+  font-size: 36px;
+  margin: 0 0 16px;
+  color: #1B1B1B;
+}
+
+h2 {
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+h3 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 16px;
+  color: #333333;
+}
+
+
+.subtitle {
+  font-style: italic;
+  text-align: center;
+  color: #696969;
+}
+
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 24px 0 32px;
+  background-color: #bdbdbd;
+}
+
+
+.MK1 img {
+  width: 100%;
+  height: 660px;
+  object-fit: cover;
+  display: block;
+  border-radius: 25px;
+  margin: 16px 0;
+}
+
+
+.MK2 > img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  border-radius: 25px;
+  margin: 24px 0 32px;
+}
+
+
+.destinos {
+  margin: 0;
+  padding-left: 24px; 
+}
+
+.destinos li {
+  margin-bottom: 40px;
+}
+
+
+.destinos li::marker {
+  font-weight: 700;
+  color: #333;
+}
+
+
+.destinos li > h3 {
+  display: inline;
+}
+
+
+.bom-para {
+  font-weight: 700;
+  margin: 8px;
+}
+
+.tags {
+
+  padding-left: 20px;
+}
+
+.tags li::marker {
+  color: #333;
+}
+
+
+.destinos li img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  border-radius: 25px;
+  margin: 16px 0 0;
+}
+
+
+.final-text {
+  margin-top: 24px;
+}
+
+
+footer {
+  text-align: center;
+  padding: 24px 0 32px;
+  color: #666;
+}
+
+footer img {
+    width: 48px;
+    vertical-align: middle;
+}
+
+
+.tags .casais {
+  color: #591B98; 
+}
+
+.tags .familias {
+  color: #E5245E; 
+}
+
+.tags .orcamento {
+  color: #E95E10; 
+}
+
+.tags li {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
